@@ -1,32 +1,41 @@
-# thodasus
+# Suryansh Gour
 
-> Reviewed, actively maintained cybersecurity projects — with the reasoning shown.
+I build and curate small security tools — mostly around open-source intelligence, detection, and the unglamorous maintenance work that keeps a project worth using.
 
-## Featured list
+<!-- Replace this line with your current role, studies or focus. One sentence is enough:
+     "Security analyst at X" / "MSc student in Y" / "Currently building Z between contracts". -->
 
-### [Cybersecurity Projects ↗](https://github.com/thodasus/cybersecurity-projects)
+## Projects
 
-**36 projects · 6 categories · every entry licence-checked and dated**
+**[cybersecurity-projects](https://github.com/thodasus/cybersecurity-projects)** — a reviewed index of 36 security projects, grouped by OSINT, defence, forensics, research, privacy and datasets. Each entry lists its licence, the date it was last checked, and why it made the list. Relevance and maintenance decide, not star count.
 
-| Category | What it covers | Projects |
-| --- | --- | --- |
-| OSINT & investigations | Reconnaissance, verification, evidence | 6 |
-| Defensive security & IR | Detection engineering, threat intel, response | 8 |
-| Forensics & malware | Memory and disk analysis, binary triage | 6 |
-| Research & labs | Vulnerability research, CTFs, testing guides | 6 |
-| Privacy & education | Hardening, OPSEC, awareness | 7 |
-| Datasets & visualisations | ATT&CK data, CTI feeds, graphs | 3 |
+**[repo-health](https://github.com/thodasus/repo-health)** — a read-only CLI that audits a curated list for archived repositories, stale pushes, renames and missing licences. No dependencies, and it exits non-zero when something needs attention, so a scheduled run catches drift.
+
+*[ADD PROJECT NAME]([ADD URL])* — [ADD ONE-LINE DESCRIPTION]
+
+## Focus
+
+The areas I keep returning to, in no particular order:
+
+- **OSINT and investigations** — [ADD WHAT YOU ACTUALLY DO HERE, e.g. "recon workflows and evidence capture"]
+- **Security research** — [ADD WHAT YOU ACTUALLY DO HERE]
+- **Detection and response** — [ADD WHAT YOU ACTUALLY DO HERE, or delete this line]
+
+<!-- Keep only what you'd be comfortable being asked about in an interview. Delete the rest. -->
 
 ## Tools
 
-### [repo-health ↗](https://github.com/thodasus/repo-health)
+<!-- Uncomment and trim. A short, honest list beats a wall of badges.
+Python · Bash · Git · Linux · [ADD TOOL]
+-->
 
-A read-only auditor for curated lists: flags archived repositories, stale pushes, renamed projects and missing licences. Zero dependencies, one command, CI-friendly exit codes.
+## Elsewhere
 
-## How projects are chosen
+- LinkedIn — [ADD LINKEDIN PROFILE URL]
+- Portfolio — [ADD PORTFOLIO URL]
+- Email — [ADD EMAIL]
+- [ADD OTHER PROFILE] — [ADD URL]
 
-Not by stars. Each candidate is scored on topical relevance, recent maintenance, documentation, licence clarity, community health and practical usefulness — stars are one small, log-scaled input among six. Dual-use tooling is flagged rather than quietly included, and repositories that primarily enable credential theft, unauthorised access or doxxing are excluded.
+---
 
-## About the list
-
-Each entry records its declared licence, the date its metadata was last checked, and why it earned a place. The list is generated from live repository metadata and reviewed before anything is published.
+Working on OSINT tooling, detection content, or a small utility that deserves to exist? I'm glad to compare notes — open an issue on any project above, or reach me on LinkedIn.
