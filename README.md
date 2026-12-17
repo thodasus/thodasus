@@ -16,6 +16,14 @@ A reviewed index of 36 security projects, grouped by OSINT, defence, forensics, 
 
 A read-only CLI that audits a curated list for archived repositories, stale pushes, renames and missing licences. Zero dependencies, and it exits non-zero when something needs attention — so a scheduled run catches drift before a reader does.
 
+### [ioc-kit](https://github.com/thodasus/ioc-kit)
+
+Pulls indicators out of unstructured text — IPs, domains, URLs, emails, hashes and CVEs — for the first five minutes of incident triage. Refangs defanged input, deduplicates, and can defang the output so it is safe to paste into a ticket.
+
+### [cti-feed-check](https://github.com/thodasus/cti-feed-check)
+
+Audits threat-intelligence feed URLs for status, freshness and format, because a feed that is reachable but frozen looks healthy. Refuses loopback and private targets, so a borrowed feed list cannot be used to probe your own network.
+
 ## How I pick
 
 - **Maintained, not merely popular.** A brilliant tool last pushed three years ago is a museum piece.
