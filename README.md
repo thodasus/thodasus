@@ -17,6 +17,12 @@
 | Privacy & education | Hardening, OPSEC, awareness | 7 |
 | Datasets & visualisations | ATT&CK data, CTI feeds, graphs | 3 |
 
+## Tools
+
+### [repo-health ↗](https://github.com/thodasus/repo-health)
+
+A read-only auditor for curated lists: flags archived repositories, stale pushes, renamed projects and missing licences. Zero dependencies, one command, CI-friendly exit codes.
+
 ## How projects are chosen
 
 Not by stars. Each candidate is scored on topical relevance, recent maintenance, documentation, licence clarity, community health and practical usefulness — stars are one small, log-scaled input among six. Dual-use tooling is flagged rather than quietly included, and repositories that primarily enable credential theft, unauthorised access or doxxing are excluded.
