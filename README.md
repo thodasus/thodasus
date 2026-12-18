@@ -28,6 +28,10 @@ Audits threat-intelligence feed URLs for status, freshness and format, because a
 
 Triages a saved `.eml` offline — SPF/DKIM/DMARC results, From/Reply-To mismatches, punycode and raw-IP links, dangerous attachments — so a suspicious email never has to be uploaded to a website to be understood.
 
+### [domain-posture](https://github.com/thodasus/domain-posture)
+
+Checks the DNS records that decide whether a domain can be spoofed — SPF, DMARC, MTA-STS, TLS-RPT — and grades the result, so "can someone send mail as us?" has a five-minute answer.
+
 ## How I pick
 
 - **Maintained, not merely popular.** A brilliant tool last pushed three years ago is a museum piece.
