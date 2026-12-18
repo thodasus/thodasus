@@ -24,6 +24,10 @@ Pulls indicators out of unstructured text — IPs, domains, URLs, emails, hashes
 
 Audits threat-intelligence feed URLs for status, freshness and format, because a feed that is reachable but frozen looks healthy. Refuses loopback and private targets, so a borrowed feed list cannot be used to probe your own network.
 
+### [eml-triage](https://github.com/thodasus/eml-triage)
+
+Triages a saved `.eml` offline — SPF/DKIM/DMARC results, From/Reply-To mismatches, punycode and raw-IP links, dangerous attachments — so a suspicious email never has to be uploaded to a website to be understood.
+
 ## How I pick
 
 - **Maintained, not merely popular.** A brilliant tool last pushed three years ago is a museum piece.
